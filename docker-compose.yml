@@ -1,0 +1,8 @@
+services:
+  rl:
+    container_name: otus_rl_hw_03
+    build: .
+    volumes:
+      - ./project:/workspace/otus_rl_hw_03
+    stdin_open: true
+    tty: true
